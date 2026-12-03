@@ -405,5 +405,42 @@
       }
     ],
     "timestamp": "2026-12-02T06:55:43.082547+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261203_110612.mp4",
+    "youtube_id": "vdmt_95sJ-k",
+    "youtube_url": "https://youtu.be/vdmt_95sJ-k",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Meditation beyond the Snowfall · Original Cinematic Harp (1080p HD)",
+    "piece_title": "Meditation beyond the Snowfall",
+    "seed": 163212881,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Tide"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Awakening"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-12-03T11:24:21.149035+00:00"
   }
 ]
