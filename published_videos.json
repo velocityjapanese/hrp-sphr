@@ -553,5 +553,42 @@
       }
     ],
     "timestamp": "2026-12-06T18:01:51.722021+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261207_223842.mp4",
+    "youtube_id": "zktPIt4dWlg",
+    "youtube_url": "https://youtu.be/zktPIt4dWlg",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Solace beneath the Sleeping Garden · Original Cinematic Harp",
+    "piece_title": "Solace beneath the Sleeping Garden",
+    "seed": 85652057,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:54",
+        "title": "II. Embers"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Cascade"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Return"
+      },
+      {
+        "time": "10:36",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "12:39",
+        "title": "VI. Drift"
+      }
+    ],
+    "timestamp": "2026-12-07T22:49:27.287552+00:00"
   }
 ]
