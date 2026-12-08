@@ -590,5 +590,42 @@
       }
     ],
     "timestamp": "2026-12-07T22:49:27.287552+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261208_211442.mp4",
+    "youtube_id": "09UAD-hGuoM",
+    "youtube_url": "https://youtu.be/09UAD-hGuoM",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Interlude in the Pale Horizon · Original Cinematic Harp",
+    "piece_title": "Interlude in the Pale Horizon",
+    "seed": 129534478,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Embers"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Tide"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Radiance"
+      }
+    ],
+    "timestamp": "2026-12-08T21:29:44.962211+00:00"
   }
 ]
