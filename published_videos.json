@@ -627,5 +627,42 @@
       }
     ],
     "timestamp": "2026-12-08T21:29:44.962211+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261209_235749.mp4",
+    "youtube_id": "QnUBhWhJDW4",
+    "youtube_url": "https://youtu.be/QnUBhWhJDW4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Meditation in the Amber Dusk · Original Cinematic Harp",
+    "piece_title": "Meditation in the Amber Dusk",
+    "seed": 227773515,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Return"
+      },
+      {
+        "time": "02:54",
+        "title": "II. Drift"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "10:36",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "12:39",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-12-10T00:12:13.367531+00:00"
   }
 ]
