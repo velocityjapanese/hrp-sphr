@@ -775,5 +775,42 @@
       }
     ],
     "timestamp": "2026-12-13T01:14:51.524488+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261214_004040.mp4",
+    "youtube_id": "pCY2vaN8Gwk",
+    "youtube_url": "https://youtu.be/pCY2vaN8Gwk",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Hymn beneath the Sleeping Stars · Original Cinematic Harp",
+    "piece_title": "Hymn beneath the Sleeping Stars",
+    "seed": 1531836040,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Return"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Stillness"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-14T00:57:44.835460+00:00"
   }
 ]
