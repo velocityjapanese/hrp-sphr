@@ -886,5 +886,42 @@
       }
     ],
     "timestamp": "2026-12-16T04:30:47.675212+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261216_192313.mp4",
+    "youtube_id": "OWM91IvGnfs",
+    "youtube_url": "https://youtu.be/OWM91IvGnfs",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Solace beneath the Distant Bells · Original Cinematic Suite",
+    "piece_title": "Solace beneath the Distant Bells",
+    "seed": 980262710,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:54",
+        "title": "II. Stillness"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Cascade"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Snowfall"
+      },
+      {
+        "time": "10:36",
+        "title": "V. Drift"
+      },
+      {
+        "time": "12:39",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-12-16T19:37:56.543859+00:00"
   }
 ]
