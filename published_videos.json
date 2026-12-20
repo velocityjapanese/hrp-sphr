@@ -1034,5 +1034,42 @@
       }
     ],
     "timestamp": "2026-12-19T15:10:21.842588+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261220_150835.mp4",
+    "youtube_id": "SJjJ6Gde5BE",
+    "youtube_url": "https://youtu.be/SJjJ6Gde5BE",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Valse beyond the Endless Blue · Original Cinematic Harp (1080p HD)",
+    "piece_title": "Valse beyond the Endless Blue",
+    "seed": 1142608848,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Tide"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-20T15:26:01.284698+00:00"
   }
 ]
