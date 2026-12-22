@@ -1108,5 +1108,42 @@
       }
     ],
     "timestamp": "2026-12-21T19:02:27.731314+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261222_163320.mp4",
+    "youtube_id": "t18He44BRAg",
+    "youtube_url": "https://youtu.be/t18He44BRAg",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Prelude for the Paper Lanterns · Original Cinematic Harp (1080p HD)",
+    "piece_title": "Prelude for the Paper Lanterns",
+    "seed": 1546734234,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Embers"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Reverie"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Tide"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Ascent"
+      }
+    ],
+    "timestamp": "2026-12-22T16:51:38.834143+00:00"
   }
 ]
