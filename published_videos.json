@@ -1145,5 +1145,42 @@
       }
     ],
     "timestamp": "2026-12-22T16:51:38.834143+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261223_162354.mp4",
+    "youtube_id": "uVvZPyd6_Lk",
+    "youtube_url": "https://youtu.be/uVvZPyd6_Lk",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Aubade upon the Crystal Tide · Original Cinematic Harp Suite",
+    "piece_title": "Aubade upon the Crystal Tide",
+    "seed": 126622614,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Drift"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Return"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Ascent"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-23T16:38:44.421993+00:00"
   }
 ]
