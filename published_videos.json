@@ -1293,5 +1293,42 @@
       }
     ],
     "timestamp": "2026-12-26T15:48:53.988552+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261227_155728.mp4",
+    "youtube_id": "LCZ1YBUpKcw",
+    "youtube_url": "https://youtu.be/LCZ1YBUpKcw",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Cantilena for the Starless Sea · Original Cinematic Harp",
+    "piece_title": "Cantilena for the Starless Sea",
+    "seed": 885938977,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Snowfall"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Embers"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Reverie"
+      }
+    ],
+    "timestamp": "2026-12-27T16:15:29.870894+00:00"
   }
 ]
