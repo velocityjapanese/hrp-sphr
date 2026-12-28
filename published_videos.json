@@ -1330,5 +1330,42 @@
       }
     ],
     "timestamp": "2026-12-27T16:15:29.870894+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261228_195342.mp4",
+    "youtube_id": "fxOUjkDXvxY",
+    "youtube_url": "https://youtu.be/fxOUjkDXvxY",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Romanza of the Hollow Vale · Original Cinematic Harp (1080p HD)",
+    "piece_title": "Romanza of the Hollow Vale",
+    "seed": 552849391,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Return"
+      },
+      {
+        "time": "02:49",
+        "title": "II. Cascade"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:44",
+        "title": "V. Tide"
+      },
+      {
+        "time": "12:44",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-28T20:11:18.686491+00:00"
   }
 ]
