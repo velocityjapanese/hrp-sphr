@@ -1404,5 +1404,42 @@
       }
     ],
     "timestamp": "2026-12-29T17:16:14.555984+00:00"
+  },
+  {
+    "video_file": "HarpSpheric_15min_20261230_165311.mp4",
+    "youtube_id": "HO4VAq6BEQU",
+    "youtube_url": "https://youtu.be/HO4VAq6BEQU",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Harp & Piano | Vespers for the Silver Rain · Original Cinematic Harp (1080p HD)",
+    "piece_title": "Vespers for the Silver Rain",
+    "seed": 1454870669,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Drift"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Dusk"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Return"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-12-30T17:04:11.589547+00:00"
   }
 ]
